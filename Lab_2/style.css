@@ -1,0 +1,97 @@
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Form Container */
+.container {
+    width: 450px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #315b85;
+}
+
+p {
+    text-align: center;
+    color: gray;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+/* Input Fields and Select Box */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Radio Buttons and Checkboxes */
+.options {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.options label {
+    display: inline;
+    margin: 0;
+    font-weight: normal;
+}
+
+.options input {
+    margin: 0;
+}
+
+/* File Upload */
+input[type="file"] {
+    margin-top: 8px;
+}
+
+/* Submit Button */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 25px;
+    background-color: #315b85;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Button Hover Effect */
+button:hover {
+    background-color: #244463;
+}
+
+/* Input Focus Effect */
+input:focus,
+select:focus {
+    outline: 2px solid #8bb8e5;
+    border-color: #315b85;
+}

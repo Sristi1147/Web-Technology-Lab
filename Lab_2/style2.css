@@ -1,0 +1,52 @@
+
+/* Table Container */
+
+.table-container {
+    width: 90%;
+    margin: 40px auto;
+    overflow-x: auto;
+}
+
+/* Table Heading */
+
+.table-container h2 {
+    text-align: center;
+    color: #315b85;
+    margin-bottom: 20px;
+}
+
+/* Table Styling */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-bottom: 30px;
+}
+
+/* Table Header and Data Cells */
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+}
+
+/* Table Header */
+
+th {
+    background-color: #315b85;
+    color: white;
+}
+
+/* Alternate Row Colors */
+
+tbody tr:nth-child(even) {
+    background-color: #eef2f7;
+}
+
+/* Hover Effect */
+
+tbody tr:hover {
+    background-color: #dce8f5;
+}
